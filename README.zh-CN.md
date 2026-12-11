@@ -2,33 +2,44 @@
 
 [English](README.md) · [项目官网](https://vane.tianchengchuangxing.com/zh/) · [GitHub 发布页](https://github.com/2237915709ztq-cmyk/vane/releases) · [微信交流群](#加入交流群)
 
-Vane 是 Vantheor OS 项目的实验性浏览器，开发时名为 Vantheor Browser，浏览器和渲染引擎均使用 Rust 编写。Windows 预览版可以打开本地 HTML 和普通 HTTP 页面，在 Win32 窗口中呈现，或将软件渲染的结果导出为 PPM 图片。
+Vane 是 Vantheor OS 项目用 Rust 编写的实验性浏览器与网页引擎。它把网页绘制的中间过程呈现出来。同一份本地 HTML 可以在 Windows 原生窗口里显示，也可以通过命令行查看文档树、绘制指令，或把最终像素导出为一张图。
 
-## 下载与运行
+你可以先改一下随附页面的高亮颜色，再渲染一次。终端会列出元素数、CSS 规则数、行框数、绘制指令数和画面校验值，便于比较修改前后的结果。
 
-1. 下载 [Vane 0.1.0 Windows x86-64 版](https://github.com/2237915709ztq-cmyk/vane/releases/download/v0.1.0/vane-windows-x86_64.zip)，然后解压。
-2. 在解压后的目录打开 PowerShell，运行随附示例。
+## 在 Windows 上试用
+
+1. 下载并解压 [Vane 0.1.0 Windows x86-64 版](https://github.com/2237915709ztq-cmyk/vane/releases/download/v0.1.0/vane-windows-x86_64.zip)。
+2. 在包含 `vantheor-browser.exe` 的目录打开 PowerShell，运行随附的 HTML 示例。
+
+```powershell
+.\vantheor-browser.exe --page fixtures/minimal.html --out vane-preview.ppm --viewport 800x600 --dump-dom --dump-commands
+```
+
+Vane 会在解压目录生成 `vane-preview.ppm`，并在终端打印 DOM 树和绘制指令。如需在 Win32 窗口里查看页面，运行下面的命令。
 
 ```powershell
 .\vantheor-browser.exe --page fixtures/minimal.html --window
 ```
 
-按 F5 重新渲染，按 Esc 关闭窗口。添加 `--gpu` 可启用 Direct3D 11 呈现。
+按 F5 重新渲染，按 Esc 关闭窗口。添加 `--gpu` 可请求 Direct3D 11 呈现。
 
-如需直接导出示例页面的 PPM 图像，可以运行：
+## 引擎怎样把源码变成画面
 
-```powershell
-.\vantheor-browser.exe --page fixtures/minimal.html --out render.ppm --viewport 800x600
-```
+1. **解析网页。** `vhe-html` 将源码转换为 DOM 树。计算样式之前，`vhe-js` 的树遍历解释器可以在这棵树上执行受支持的内联 JavaScript。
+2. **计算样式和布局。** `vhe-css` 解析 CSS 规则，`vhe-style` 按层叠规则确定样式，`vhe-layout` 计算块盒尺寸与位置，并给行内内容换行。
+3. **绘制画面。** `vhe-paint` 按顺序列出填充矩形、绘制文字等操作，再用 CPU 光栅化。命令行可以将像素保存为 PPM 图片，`vhe-shell` 可以在 Win32 窗口呈现这张画面。
+4. **运行扩展。** `vhe-ext` 读取 Manifest V3 清单、检查扩展权限，并在独立的解释器上下文中执行受支持的内容脚本。当前实现了扩展本地存储和运行时消息等部分接口。
 
-## 当前能力
+数据如何在模块之间流转，见[架构说明](ARCHITECTURE.md)。已覆盖的语法及接口见[兼容性矩阵](COMPATIBILITY.md)。
 
-- 实现了 HTML、CSS、JavaScript、DOM 事件和 Manifest V3 扩展的部分功能。
-- 渲染引擎包括保留式渲染、增量布局与绘制、软件光栅化，以及 Windows 下可选的 Direct3D 11 呈现。
-- HTTP/1.1 客户端可用于基础浏览实验，目前尚未支持 HTTPS 和 HTTP/2。
-- 已通过与 Vantheor OS 合成器的帧协议集成测试。完整浏览器引擎目前仍运行在宿主系统，尚未作为 Vantheor OS 用户态进程运行。
+## 预览版状态
 
-具体的 API 和渲染范围见 [兼容性矩阵](COMPATIBILITY.md)。
+| 领域 | 当前范围 |
+| --- | --- |
+| 网页加载 | 支持本地 HTML 和明文 HTTP/1.1 网页，HTTPS 和 HTTP/2 尚未支持。 |
+| 标准覆盖 | HTML、CSS、JavaScript、DOM 事件和 Manifest V3 扩展目前均为子集实现。 |
+| Windows 外壳 | Win32 窗口可以显示页面，原生界面中的地址栏和标签点击交互仍待接入。 |
+| Vantheor OS | 帧格式已通过合成器集成测试。浏览器作为 Vantheor OS 用户态进程运行仍在计划中。 |
 
 ## 从源码构建
 
@@ -42,7 +53,6 @@ cargo +stable-x86_64-pc-windows-gnu test --workspace --locked
 
 如果 MinGW 无法链接含非 ASCII 字符的路径，请使用纯 ASCII 路径检出仓库，或将 `CARGO_TARGET_DIR` 设为纯 ASCII 路径。仓库的 [shared/](shared/) 目录包含构建所需的 Vantheor OS 共享组件。
 
-- [架构说明](ARCHITECTURE.md)
 - [依赖清单](DEPENDENCIES.md)
 
 ## 反馈与贡献
