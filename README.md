@@ -1,6 +1,6 @@
 # Vane
 
-[简体中文](README.zh-CN.md) · [Project website](https://vane.tianchengchuangxing.com) · [GitHub Releases](https://github.com/2237915709ztq-cmyk/vane/releases)
+[简体中文](README.zh-CN.md) · [Official website](https://vane.tianchengchuangxing.com/) · [GitHub Releases](https://github.com/2237915709ztq-cmyk/vane/releases) · [WeChat community](#join-the-community)
 
 Vane, developed as Vantheor Browser, is an experimental Rust browser and rendering engine for the Vantheor OS project. The Windows preview opens local HTML or a plain HTTP page, displays it in a Win32 window, and can export the software-rendered result as a PPM image.
 
@@ -44,7 +44,18 @@ If MinGW cannot link files under a path containing non-ASCII characters, use an 
 
 - [Architecture](ARCHITECTURE.md)
 - [Dependencies](DEPENDENCIES.md)
-- [Contributing](CONTRIBUTING.md)
+
+## Feedback and contributions
+
+Open a [GitHub issue](https://github.com/2237915709ztq-cmyk/vane/issues/new/choose) to report a bug or suggest a feature. For changes to the code or documentation, see the [contributing guide](CONTRIBUTING.md). Planned work is listed in the [roadmap](ROADMAP.md).
+
+## Join the community
+
+Scan the QR code in WeChat to join the Vantheor OS group for discussions about Vantheor OS, Vane, and Yaoyan.
+
+![WeChat QR code for the Vantheor OS group](docs/community-wechat.png)
+
+This invitation code is valid before December 18, 2026.
 
 ## License
 

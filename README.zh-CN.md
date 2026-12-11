@@ -1,6 +1,6 @@
 # Vane 浏览器
 
-[English](README.md) · [项目官网](https://vane.tianchengchuangxing.com/) · [GitHub 发布页](https://github.com/2237915709ztq-cmyk/vane/releases)
+[English](README.md) · [项目官网](https://vane.tianchengchuangxing.com/zh/) · [GitHub 发布页](https://github.com/2237915709ztq-cmyk/vane/releases) · [微信交流群](#加入交流群)
 
 Vane 是 Vantheor OS 项目的实验性浏览器，开发时名为 Vantheor Browser，浏览器和渲染引擎均使用 Rust 编写。Windows 预览版可以打开本地 HTML 和普通 HTTP 页面，在 Win32 窗口中呈现，或将软件渲染的结果导出为 PPM 图片。
 
@@ -44,7 +44,18 @@ cargo +stable-x86_64-pc-windows-gnu test --workspace --locked
 
 - [架构说明](ARCHITECTURE.md)
 - [依赖清单](DEPENDENCIES.md)
-- [贡献约定](CONTRIBUTING.md)
+
+## 反馈与贡献
+
+通过 [GitHub Issues](https://github.com/2237915709ztq-cmyk/vane/issues/new/choose) 报告问题或提出功能建议。修改代码或文档前，可查看[贡献约定](CONTRIBUTING.md)。计划中的工作见[路线图](ROADMAP.md)。
+
+## 加入交流群
+
+用微信扫描二维码，即可加入 Vantheor OS 交流群，讨论 Vantheor OS、Vane 和爻言。
+
+![Vantheor OS 微信交流群二维码](docs/community-wechat.png)
+
+本期二维码在 2026 年 12 月 18 日前有效。
 
 ## 许可证
 
