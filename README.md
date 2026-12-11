@@ -6,6 +6,8 @@ Vane is an experimental browser and web engine written in Rust for the Vantheor 
 
 Try changing the highlight color in the bundled example and render it again. The terminal shows the number of elements, CSS rules, line boxes, and paint commands alongside a checksum of the resulting frame.
 
+![Vane rendering the bundled local HTML example](docs/rendering-preview.png)
+
 ## Try it on Windows
 
 1. Download and extract [Vane 0.1.0 for Windows x86-64](https://github.com/2237915709ztq-cmyk/vane/releases/download/v0.1.0/vane-windows-x86_64.zip).

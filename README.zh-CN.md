@@ -6,6 +6,8 @@ Vane 是 Vantheor OS 项目用 Rust 编写的实验性浏览器与网页引擎�
 
 你可以先改一下随附页面的高亮颜色，再渲染一次。终端会列出元素数、CSS 规则数、行框数、绘制指令数和画面校验值，便于比较修改前后的结果。
 
+![Vane 渲染随发布包附带的本地 HTML 示例](docs/rendering-preview.png)
+
 ## 在 Windows 上试用
 
 1. 下载并解压 [Vane 0.1.0 Windows x86-64 版](https://github.com/2237915709ztq-cmyk/vane/releases/download/v0.1.0/vane-windows-x86_64.zip)。
