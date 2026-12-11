@@ -1,0 +1,69 @@
+[package]
+name = "vantheor-browser"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Vane experimental web browser and rendering engine"
+
+[[bin]]
+name = "vantheor-browser"
+path = "src/main.rs"
+
+[dependencies]
+vhe-text.workspace = true
+vhe-html.workspace = true
+vhe-css.workspace = true
+vhe-style.workspace = true
+vhe-layout.workspace = true
+vhe-paint.workspace = true
+vhe-js.workspace = true
+vhe-net.workspace = true
+vhe-store.workspace = true
+vhe-ui.workspace = true
+vhe-shell.workspace = true
+vhe-ext.workspace = true
+vhe-kernel.workspace = true
+
+[workspace]
+members = [
+    "crates/vhe-text",
+    "crates/vhe-html",
+    "crates/vhe-css",
+    "crates/vhe-style",
+    "crates/vhe-layout",
+    "crates/vhe-paint",
+    "crates/vhe-ext",
+    "crates/vhe-js",
+    "crates/vhe-net",
+    "crates/vhe-store",
+    "crates/vhe-ui",
+    "crates/vhe-shell",
+    "crates/vhe-kernel",
+    "shared/compositor",
+    "shared/ed25519",
+    "shared/ipc",
+    "shared/vantheorfs",
+]
+resolver = "3"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "Apache-2.0"
+
+[workspace.dependencies]
+vhe-text = { path = "crates/vhe-text" }
+vhe-html = { path = "crates/vhe-html" }
+vhe-css = { path = "crates/vhe-css" }
+vhe-style = { path = "crates/vhe-style" }
+vhe-layout = { path = "crates/vhe-layout" }
+vhe-paint = { path = "crates/vhe-paint" }
+vhe-ext = { path = "crates/vhe-ext" }
+vhe-js = { path = "crates/vhe-js" }
+vhe-net = { path = "crates/vhe-net" }
+vhe-store = { path = "crates/vhe-store" }
+vhe-ui = { path = "crates/vhe-ui" }
+vhe-shell = { path = "crates/vhe-shell" }
+vhe-kernel = { path = "crates/vhe-kernel" }

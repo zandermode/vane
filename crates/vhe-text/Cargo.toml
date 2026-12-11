@@ -1,0 +1,7 @@
+[package]
+name = "vhe-text"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Deterministic bitmap font and text metrics for Vantheor Web Engine host tests"

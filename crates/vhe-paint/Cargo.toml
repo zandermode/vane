@@ -1,0 +1,16 @@
+[package]
+name = "vhe-paint"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Vantheor Web Engine paint commands and CPU raster backend"
+
+[dependencies]
+vhe-layout.workspace = true
+vhe-style.workspace = true
+vhe-text.workspace = true
+
+[dev-dependencies]
+vhe-css.workspace = true
+vhe-html.workspace = true

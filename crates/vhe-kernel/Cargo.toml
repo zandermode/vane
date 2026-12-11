@@ -1,0 +1,22 @@
+[package]
+name = "vhe-kernel"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Vantheor browser kernel: retained sessions, tab lifecycle and OS frame protocol"
+
+[dependencies]
+vhe-text.workspace = true
+vhe-html.workspace = true
+vhe-css.workspace = true
+vhe-style.workspace = true
+vhe-layout.workspace = true
+vhe-paint.workspace = true
+vhe-js.workspace = true
+
+# Cross-repository protocol proof: the OS compositor crate decodes the frames
+# this kernel emits, and both sides must accept the same bytes.
+[dev-dependencies]
+vantheor-compositor = { path = "../../shared/compositor" }
+vantheor-ipc = { path = "../../shared/ipc" }

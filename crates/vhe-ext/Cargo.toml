@@ -1,0 +1,12 @@
+[package]
+name = "vhe-ext"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Vantheor Extension Platform: Manifest V3 model, permissions, chrome.* registry and IPC"
+
+[dependencies]
+vhe-html.workspace = true
+vhe-js.workspace = true
+vantheor-ed25519 = { path = "../../shared/ed25519" }

@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Vantheor Browser Phase 1</title>
+    <style>
+      body { margin: 8px; font-size: 16px; color: #222222; }
+      h1 { font-size: 32px; }
+      h2 { font-size: 24px; }
+      h3 { font-size: 18px; }
+      .highlight { background-color: #ffee88; padding: 4px; }
+      .card {
+        width: 220px;
+        margin: 10px;
+        padding: 8px;
+        border: 2px solid #3355aa;
+        background-color: #f0f4ff;
+      }
+      .badge {
+        display: inline;
+        background-color: #ffddaa;
+        border: 1px solid #aa6600;
+        font-size: 12px;
+        padding: 2px;
+      }
+      #fixed {
+        width: 160px;
+        height: 40px;
+        padding: 6px;
+        border: 3px solid #228844;
+        background-color: #e0ffe0;
+      }
+      a { color: #0000ee; }
+      .red { color: #cc0000; font-size: 20px; }
+    </style>
+  </head>
+  <body>
+    <h1>That's Vantheor Browser</h1>
+    <h2>Native rendering pipeline</h2>
+    <h3>Phase one subset</h3>
+    <p>Plain paragraph text with <span class="highlight">a highlighted span</span> and a normal span.</p>
+    <p class="red">Second paragraph with colored text and <a href="https://example.com">a link</a>.</p>
+    <div class="card">
+      <p>Card inner paragraph with padding and border.</p>
+      <img src="placeholder.png" width="64" height="32" alt="placeholder">
+    </div>
+    <div id="fixed">Fixed size block</div>
+    <p>Inline badge: <span class="badge">NEW</span> after badge text.</p>
+  </body>
+</html>

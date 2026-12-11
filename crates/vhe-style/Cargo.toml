@@ -1,0 +1,11 @@
+[package]
+name = "vhe-style"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Vantheor Web Engine cascade and computed styles"
+
+[dependencies]
+vhe-css.workspace = true
+vhe-html.workspace = true

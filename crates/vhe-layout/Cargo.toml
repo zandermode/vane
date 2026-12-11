@@ -1,0 +1,15 @@
+[package]
+name = "vhe-layout"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Vantheor Web Engine box model and Phase 1 block/inline layout"
+
+[dependencies]
+vhe-html.workspace = true
+vhe-style.workspace = true
+vhe-text.workspace = true
+
+[dev-dependencies]
+vhe-css.workspace = true

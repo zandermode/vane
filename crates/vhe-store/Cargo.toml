@@ -1,0 +1,11 @@
+[package]
+name = "vhe-store"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Vantheor Web Engine cookies, HTTP cache and persistent key-value storage"
+
+[dependencies]
+vhe-net.workspace = true
+vantheor-fs = { path = "../../shared/vantheorfs" }
