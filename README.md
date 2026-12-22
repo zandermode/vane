@@ -1,6 +1,6 @@
 # Vane
 
-[简体中文](README.zh-CN.md) · [Official website](https://vane.tianchengchuangxing.com/) · [GitHub Releases](https://github.com/2237915709ztq-cmyk/vane/releases) · [WeChat community](#join-the-community)
+[简体中文](README.zh-CN.md) · [Official website](https://vane.tianchengchuangxing.com/) · [GitHub Releases](https://github.com/zandermode/vane/releases) · [WeChat community](#join-the-community)
 
 Vane is an experimental browser and web engine written in Rust for the Vantheor OS project. It makes the steps involved in rendering a page easy to inspect. Run the same local HTML through a native Windows window and a command-line renderer, then examine the document tree, drawing operations, or final pixels.
 
@@ -10,7 +10,7 @@ Try changing the highlight color in the bundled example and render it again. The
 
 ## Try it on Windows
 
-1. Download and extract [Vane 0.1.0 for Windows x86-64](https://github.com/2237915709ztq-cmyk/vane/releases/download/v0.1.0/vane-windows-x86_64.zip).
+1. Download and extract [Vane 0.1.0 for Windows x86-64](https://github.com/zandermode/vane/releases/download/v0.1.0/vane-windows-x86_64.zip).
 2. Open PowerShell in the folder containing `vantheor-browser.exe` and run the bundled HTML example.
 
 ```powershell
@@ -59,7 +59,7 @@ If MinGW cannot link files under a path containing non-ASCII characters, use an 
 
 ## Feedback and contributions
 
-Open a [GitHub issue](https://github.com/2237915709ztq-cmyk/vane/issues/new/choose) to report a bug or suggest a feature. For changes to the code or documentation, see the [contributing guide](CONTRIBUTING.md). Planned work is listed in the [roadmap](ROADMAP.md).
+Open a [GitHub issue](https://github.com/zandermode/vane/issues/new/choose) to report a bug or suggest a feature. For changes to the code or documentation, see the [contributing guide](CONTRIBUTING.md). Planned work is listed in the [roadmap](ROADMAP.md).
 
 ## Join the community
 

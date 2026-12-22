@@ -1,6 +1,6 @@
 # Vane 浏览器
 
-[English](README.md) · [项目官网](https://vane.tianchengchuangxing.com/zh/) · [GitHub 发布页](https://github.com/2237915709ztq-cmyk/vane/releases) · [微信交流群](#加入交流群)
+[English](README.md) · [项目官网](https://vane.tianchengchuangxing.com/zh/) · [GitHub 发布页](https://github.com/zandermode/vane/releases) · [微信交流群](#加入交流群)
 
 Vane 是 Vantheor OS 项目用 Rust 编写的实验性浏览器与网页引擎。它把网页绘制的中间过程呈现出来。同一份本地 HTML 可以在 Windows 原生窗口里显示，也可以通过命令行查看文档树、绘制指令，或把最终像素导出为一张图。
 
@@ -10,7 +10,7 @@ Vane 是 Vantheor OS 项目用 Rust 编写的实验性浏览器与网页引擎�
 
 ## 在 Windows 上试用
 
-1. 下载并解压 [Vane 0.1.0 Windows x86-64 版](https://github.com/2237915709ztq-cmyk/vane/releases/download/v0.1.0/vane-windows-x86_64.zip)。
+1. 下载并解压 [Vane 0.1.0 Windows x86-64 版](https://github.com/zandermode/vane/releases/download/v0.1.0/vane-windows-x86_64.zip)。
 2. 在包含 `vantheor-browser.exe` 的目录打开 PowerShell，运行随附的 HTML 示例。
 
 ```powershell
@@ -59,7 +59,7 @@ cargo +stable-x86_64-pc-windows-gnu test --workspace --locked
 
 ## 反馈与贡献
 
-通过 [GitHub Issues](https://github.com/2237915709ztq-cmyk/vane/issues/new/choose) 报告问题或提出功能建议。修改代码或文档前，可查看[贡献约定](CONTRIBUTING.md)。计划中的工作见[路线图](ROADMAP.md)。
+通过 [GitHub Issues](https://github.com/zandermode/vane/issues/new/choose) 报告问题或提出功能建议。修改代码或文档前，可查看[贡献约定](CONTRIBUTING.md)。计划中的工作见[路线图](ROADMAP.md)。
 
 ## 加入交流群
 
